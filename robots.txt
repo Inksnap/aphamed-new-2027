@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aphamedprints.com/sitemap.xml
+Sitemap: https://aphamedprints.com/sitemap-images.xml
