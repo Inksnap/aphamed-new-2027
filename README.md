@@ -23,7 +23,7 @@ Repo: **Inksnap/aphamed-new-2027** (the old repo Inksnap/aphamed stays untouched
    GitHub's web upload handles large files in batches — if it is too big in one go,
    upload `assets/images/` in a few batches, then the rest.
 3. Commit, then turn on GitHub Pages: **Settings → Pages → Deploy from a branch → main → /(root) → Save**.
-4. Point aphamedprints.com at the Pages site when you are happy with it.
+4. Point aphamed.com at the Pages site when you are happy with it.
 
 ## Preview locally
 Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder
